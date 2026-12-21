@@ -14,7 +14,7 @@
     <td align="center" valign="middle" width="680">
       <img src="https://media.discordapp.net/attachments/1464813136464052267/1584468363260862504/2_sin_titulo_20261221041121.png?ex=6b2a22a7&is=6b28d127&hm=96102e3856446de394b18cf66b7fdc0964c45f047a164cbbd7e1e23a28a4695e&format=webp&quality=lossless&width=1024&height=585" width="590" />
       <br>
-      (っ- ‸ - ς) 𝓪ndres or 𝓰ackt　
+       𝓪ndres or 𝓰ackt (っ- ‸ - ς) 
       <br>
       <img src="https://64.media.tumblr.com/tumblr_maxmjhpINT1roozkr.gifv" />
     </td>
