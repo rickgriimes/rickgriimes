@@ -1,5 +1,5 @@
 <p align="center">ㅤ
-<a href="https://listography.com/dance_gavin_dance">listography</a>ㅤㅤ   <a href="https://thechesapeakeripper.atabook.org/">ata</a>   <a href="https://dni-criteria.carrd.co/">dni</a> ㅤ  <a href="https://rentry.co/kannibal">rentry</a>ㅤ 
+<a href="https://listography.com/dance_gavin_dance">listography</a>ㅤㅤ ﾠﾠﾠﾠﾠ  <a href="https://thechesapeakeripper.atabook.org/">ata</a>   <a href="https://dni-criteria.carrd.co/">dni</a> ㅤ  <a href="https://rentry.co/kannibal">rentry</a>ㅤ 
  
 <p align="center">  <img src="https://media.discordapp.net/attachments/1464813136464052267/1584473081647333447/3_sin_titulo_20261221043011.png?ex=6b2a270c&is=6b28d58c&hm=744ebec2e79444b2de7a5c0ff6de6d1504d3c74aa34e844b32fb49a6ebe594a3&format=webp&quality=lossless&width=1280&height=216" width="800" />
 <p align="center"> 
@@ -8,4 +8,8 @@
 
 <p align="center">  <img src="https://media.discordapp.net/attachments/1464813136464052267/1584473081999659119/3_sin_titulo_20261221043006.png?ex=6b2a270c&is=6b28d58c&hm=09009ad38ab1d573482d55f3324ab7407ea664ec4217ba78687d269977bfe5cf&format=webp&quality=lossless&width=1280&height=216"  width="800" </p>
  
-ㅤㅤㅤ
+ㅤㅤdiv align="center">ㅤ
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=pt3hbvsg7qndv4tyfxrfw4a07&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=aa5573&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+</a>
+</div>
+<div align="center">
